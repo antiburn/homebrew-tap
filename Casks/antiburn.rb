@@ -1,9 +1,9 @@
 cask "antiburn" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.10.0"
-  sha256 arm:   "f81521ab5164421a355af5a3401fe8da4fd41ff586f68afa1b970411a28d9fdc",
-         intel: "c125c5b0e391ef801d926a3ffb023a2de2e7af71b56b40425d55ea70e78ab74c"
+  version "0.11.2"
+  sha256 arm:   "18eb86cf6adec9627b9c97aac5eb81e60fce3337223056d9deacd33fd9851437",
+         intel: "fa8543114f05d103a74ae3fb02ee9aa469f931c13789c7ae0c2509415148088e"
 
   url "https://github.com/antiburn/antiburn/releases/download/antiburn-v#{version}/antiburn_#{version}_#{arch}.dmg"
   name "antiburn"
